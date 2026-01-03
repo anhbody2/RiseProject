@@ -1,0 +1,32 @@
+{
+  "name": "riseproject",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "RiseProject"
+  ],
+  "homepage": "https://github.com/anhbody2/RiseProject#readme",
+  "bugs": {
+    "url": "https://github.com/anhbody2/RiseProject/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anhbody2/RiseProject.git"
+  },
+  "license": "ISC",
+  "author": "Tuan Anh",
+  "type": "commonjs",
+  "main": "/app.js",
+  "scripts": {
+    "start": "nodemon server/app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-handlebars": "^8.0.4",
+    "react": "^19.2.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "vite": "^7.3.0"
+  }
+}
